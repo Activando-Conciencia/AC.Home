@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Sitio Web Profesional</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">MiMarca<span>.</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sección Principal (Hero) -->
+  <section id="inicio" class="hero">
+    <div class="container hero-content">
+      <h1>Soluciones profesionales a tu alcance</h1>
+      <p>Describe aquí en dos líneas qué ofrece tu proyecto, firma o servicio y cómo ayudas a tus clientes.</p>
+      <a href="#contacto" class="btn-primary">Solicitar información</a>
+    </div>
+  </section>
+
+  <!-- Sección de Servicios / Tarjetas -->
+  <section id="servicios" class="section">
+    <div class="container">
+      <h2 class="section-title">Nuestros Servicios</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Servicio 1</h3>
+          <p>Breve explicación de tu primer servicio principal, beneficios y alcance.</p>
+        </div>
+        <div class="card">
+          <h3>Servicio 2</h3>
+          <p>Breve explicación de tu segundo servicio o área de especialidad.</p>
+        </div>
+        <div class="card">
+          <h3>Servicio 3</h3>
+          <p>Breve explicación de tu tercer servicio o atención personalizada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Contacto / Formulario -->
+  <section id="contacto" class="section bg-light">
+    <div class="container form-container">
+      <h2 class="section-title">Contáctanos</h2>
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required>
+        </div>
+        <div class="form-group">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" placeholder="ejemplo@correo.com" required>
+        </div>
+        <div class="form-group">
+          <label for="telefono">Teléfono / WhatsApp</label>
+          <input type="tel" id="telefono" placeholder="+507 6000-0000">
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Mensaje o consulta</label>
+          <textarea id="mensaje" rows="4" placeholder="Escribe aquí tu consulta..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Enviar consulta</button>
+        <p id="formFeedback" class="feedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 MiMarca. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
